@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T20:49:20.945Z",
+  "generatedAt": "2026-12-07T21:19:52.544Z",
   "totals": {
     "uniqueUrls": 592,
     "occurrences": 1039,
-    "ok": 363,
+    "ok": 365,
     "redirect": 39,
-    "broken": 190
+    "broken": 188
   },
   "broken": [
     {
@@ -57,6 +57,16 @@
       "scopeName": "Lisbon, Portugal",
       "section": "sources",
       "path": "sources.visa.0"
+    },
+    {
+      "url": "https://www.caislisbon.org",
+      "label": "CAISL — Carlucci American International School",
+      "code": 403,
+      "scope": "city",
+      "scopeId": "lisbon-pt",
+      "scopeName": "Lisbon, Portugal",
+      "section": "sources",
+      "path": "sources.schools.0"
     },
     {
       "url": "https://www.bayut.com",
@@ -549,16 +559,6 @@
       "path": "sources.cost.0"
     },
     {
-      "url": "https://www.madlan.co.il",
-      "label": "Madlan.co.il — Israeli property portal with map-based search",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "tel-aviv-il",
-      "scopeName": "Tel Aviv, Israel",
-      "section": "housing",
-      "path": "housing.searchPortals.1"
-    },
-    {
       "url": "https://www.gov.il/en/departments/ministry_of_foreign_affairs",
       "label": "Israel Ministry of Foreign Affairs — Visa information",
       "code": 403,
@@ -579,16 +579,6 @@
       "path": "sources.cost.0"
     },
     {
-      "url": "https://www.madlan.co.il",
-      "label": "Madlan.co.il — Israeli property portal with map-based search",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "eilat-il",
-      "scopeName": "Eilat, Israel",
-      "section": "housing",
-      "path": "housing.searchPortals.1"
-    },
-    {
       "url": "https://www.gov.il/en/departments/ministry_of_foreign_affairs",
       "label": "Israel Ministry of Foreign Affairs — Visa information",
       "code": 403,
@@ -607,16 +597,6 @@
       "scopeName": "Eilat, Israel",
       "section": "sources",
       "path": "sources.cost.0"
-    },
-    {
-      "url": "https://www.madlan.co.il",
-      "label": "Madlan.co.il — Israeli property portal with map-based search",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "beer-sheva-il",
-      "scopeName": "Beer Sheva, Israel",
-      "section": "housing",
-      "path": "housing.searchPortals.1"
     },
     {
       "url": "https://www.gov.il/en/departments/ministry_of_foreign_affairs",
@@ -1389,16 +1369,6 @@
       "path": "sources.cost.0"
     },
     {
-      "url": "https://www.madlan.co.il",
-      "label": "Madlan.co.il — map-based rentals and sales",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "jerusalem-il",
-      "scopeName": "Jerusalem, Israel",
-      "section": "housing",
-      "path": "housing.searchPortals.1"
-    },
-    {
       "url": "https://www.numbeo.com/cost-of-living/in/Jerusalem",
       "label": "Jerusalem — Numbeo",
       "code": 503,
@@ -1667,16 +1637,6 @@
       "scopeName": "Vienna, Austria",
       "section": "housing",
       "path": "housing.searchPortals.1"
-    },
-    {
-      "url": "https://immobilien.derstandard.at",
-      "label": "Der Standard Immo — Vienna newspaper rental section, often premium / family flats",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "vienna-at",
-      "scopeName": "Vienna, Austria",
-      "section": "housing",
-      "path": "housing.searchPortals.2"
     },
     {
       "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
@@ -2707,16 +2667,6 @@
       "scopeName": "Tallinn, Estonia",
       "section": "sources",
       "path": "sources.cost.0"
-    },
-    {
-      "url": "https://www.myhome.ge",
-      "label": "MyHome.ge — Georgia's largest property portal",
-      "code": 503,
-      "scope": "city",
-      "scopeId": "tbilisi-ge",
-      "scopeName": "Tbilisi, Georgia",
-      "section": "housing",
-      "path": "housing.searchPortals.0"
     },
     {
       "url": "https://www.numbeo.com/cost-of-living/in/Tbilisi",
