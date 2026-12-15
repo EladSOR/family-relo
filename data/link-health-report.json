@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T21:19:52.544Z",
+  "generatedAt": "2026-12-15T04:24:12.991Z",
   "totals": {
     "uniqueUrls": 592,
     "occurrences": 1039,
-    "ok": 365,
-    "redirect": 39,
-    "broken": 188
+    "ok": 363,
+    "redirect": 38,
+    "broken": 191
   },
   "broken": [
     {
@@ -317,6 +317,26 @@
       "scopeName": "Amsterdam, Netherlands",
       "section": "sources",
       "path": "sources.cost.0"
+    },
+    {
+      "url": "https://www.mvcr.cz/mvcren/article/employee-card.aspx",
+      "label": "Czech Employee Card Zaměstnanecká karta official requirements",
+      "code": "fetch failed",
+      "scope": "city",
+      "scopeId": "prague-cz",
+      "scopeName": "Prague, Czech Republic",
+      "section": "visa",
+      "path": "visa.options.1.officialLink"
+    },
+    {
+      "url": "https://www.mvcr.cz/mvcren/article/employee-card.aspx",
+      "label": "Czech Employee Card — Ministry of Interior official",
+      "code": "fetch failed",
+      "scope": "city",
+      "scopeId": "prague-cz",
+      "scopeName": "Prague, Czech Republic",
+      "section": "sources",
+      "path": "sources.visa.0"
     },
     {
       "url": "https://www.numbeo.com/cost-of-living/in/Prague",
@@ -1559,16 +1579,6 @@
       "path": "housing.searchPortals.2"
     },
     {
-      "url": "https://www.irishimmigration.ie/",
-      "label": "Irish Naturalisation and Immigration Service (INIS) official",
-      "code": 403,
-      "scope": "city",
-      "scopeId": "dublin-ie",
-      "scopeName": "Dublin, Ireland",
-      "section": "sources",
-      "path": "sources.visa.0"
-    },
-    {
       "url": "https://www.numbeo.com/cost-of-living/in/Dublin",
       "label": "Dublin Cost of Living — Numbeo",
       "code": 503,
@@ -1639,6 +1649,16 @@
       "path": "housing.searchPortals.1"
     },
     {
+      "url": "https://immobilien.derstandard.at",
+      "label": "Der Standard Immo — Vienna newspaper rental section, often premium / family flats",
+      "code": 403,
+      "scope": "city",
+      "scopeId": "vienna-at",
+      "scopeName": "Vienna, Austria",
+      "section": "housing",
+      "path": "housing.searchPortals.2"
+    },
+    {
       "url": "https://www.numbeo.com/cost-of-living/in/Vienna",
       "label": "Vienna Cost of Living — Numbeo",
       "code": 503,
@@ -1647,6 +1667,26 @@
       "scopeName": "Vienna, Austria",
       "section": "sources",
       "path": "sources.cost.0"
+    },
+    {
+      "url": "https://www.nyidanmark.dk/en-GB",
+      "label": "SIRI — Danish work and residence permits official",
+      "code": "The operation was aborted due to timeout",
+      "scope": "city",
+      "scopeId": "copenhagen-dk",
+      "scopeName": "Copenhagen, Denmark",
+      "section": "visa",
+      "path": "visa.options.1.officialLink"
+    },
+    {
+      "url": "https://www.nyidanmark.dk/en-GB",
+      "label": "SIRI — Danish Immigration Service official",
+      "code": "The operation was aborted due to timeout",
+      "scope": "city",
+      "scopeId": "copenhagen-dk",
+      "scopeName": "Copenhagen, Denmark",
+      "section": "sources",
+      "path": "sources.visa.0"
     },
     {
       "url": "https://www.numbeo.com/cost-of-living/in/Copenhagen",
@@ -1681,7 +1721,7 @@
     {
       "url": "https://www.stadt-zuerich.ch/hhd/de/index.html",
       "label": "City of Zurich housing office — subsidised queues (German)",
-      "code": 404,
+      "code": "The operation was aborted due to timeout",
       "scope": "city",
       "scopeId": "zurich-ch",
       "scopeName": "Zurich, Switzerland",
@@ -2669,6 +2709,16 @@
       "path": "sources.cost.0"
     },
     {
+      "url": "https://www.myhome.ge",
+      "label": "MyHome.ge — Georgia's largest property portal",
+      "code": 403,
+      "scope": "city",
+      "scopeId": "tbilisi-ge",
+      "scopeName": "Tbilisi, Georgia",
+      "section": "housing",
+      "path": "housing.searchPortals.0"
+    },
+    {
       "url": "https://www.numbeo.com/cost-of-living/in/Tbilisi",
       "label": "Tbilisi Cost of Living — Numbeo",
       "code": 503,
@@ -2911,7 +2961,7 @@
     {
       "url": "https://casa.sapo.pt",
       "label": "Casa Sapo — additional Portuguese rental and sales inventory",
-      "code": 429,
+      "code": "The operation was aborted due to timeout",
       "scope": "city",
       "scopeId": "faro-pt",
       "scopeName": "Faro, Portugal",
@@ -3291,28 +3341,6 @@
       "scopeName": "Amsterdam, Netherlands",
       "section": "sources",
       "path": "sources.weather.1"
-    },
-    {
-      "url": "https://www.mvcr.cz/mvcren/article/employee-card.aspx",
-      "label": "Czech Employee Card Zaměstnanecká karta official requirements",
-      "code": 301,
-      "redirectTo": "https://mv.gov.cz/mvcren/article/employee-card.aspx",
-      "scope": "city",
-      "scopeId": "prague-cz",
-      "scopeName": "Prague, Czech Republic",
-      "section": "visa",
-      "path": "visa.options.1.officialLink"
-    },
-    {
-      "url": "https://www.mvcr.cz/mvcren/article/employee-card.aspx",
-      "label": "Czech Employee Card — Ministry of Interior official",
-      "code": 301,
-      "redirectTo": "https://mv.gov.cz/mvcren/article/employee-card.aspx",
-      "scope": "city",
-      "scopeId": "prague-cz",
-      "scopeName": "Prague, Czech Republic",
-      "section": "sources",
-      "path": "sources.visa.0"
     },
     {
       "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/",
